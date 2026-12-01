@@ -20,6 +20,8 @@ const mockInventaire = [
   { id: '3', nom: 'Pots 500g', categorie: 'Conditionnement', quantite: 500, seuil: 100, prix: 0.45 },
   { id: '4', nom: 'Gants cuir', categorie: 'Protection', quantite: 5, seuil: 2, prix: 25.00 },
   { id: '5', nom: 'Enfumoir', categorie: 'Matériel', quantite: 3, seuil: 1, prix: 45.00 },
+  { id: '6', nom: 'Piège anti-frelons sélectif', categorie: 'Protection rucher', quantite: 12, seuil: 4, prix: 32.00 },
+  { id: '7', nom: 'Harpe électrique solaire', categorie: 'Protection rucher', quantite: 3, seuil: 1, prix: 285.00 },
 ];
 
 const Inventaire = () => {
@@ -185,6 +187,7 @@ const Inventaire = () => {
                 <option>Consommable</option>
                 <option>Conditionnement</option>
                 <option>Protection</option>
+                <option>Protection rucher</option>
               </select>
             </div>
             <div className="grid grid-cols-2 gap-4">
