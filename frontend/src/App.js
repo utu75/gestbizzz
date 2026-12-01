@@ -22,6 +22,7 @@ import Sanitaire from "./pages/Sanitaire";
 import Recoltes from "./pages/Recoltes";
 import Rapports from "./pages/Rapports";
 import Calendrier from "./pages/Calendrier";
+import AntiFrelons from "./pages/AntiFrelons";
 
 // Layout
 import MainLayout from "./components/Layout/MainLayout";
@@ -104,6 +105,7 @@ function AppRoutes() {
         <Route path="/miellerie" element={<Miellerie />} />
         <Route path="/atelier" element={<Atelier />} />
         <Route path="/inventaire" element={<Inventaire />} />
+        <Route path="/anti-frelons" element={<AntiFrelons />} />
         <Route path="/parrainage" element={<Parrainage />} />
         <Route path="/parametres" element={<Settings />} />
         <Route path="/offres" element={<Plans />} />

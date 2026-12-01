@@ -17,6 +17,7 @@ import {
   FileBarChart,
   Wheat,
   X,
+  ShieldCheck,
 } from "lucide-react";
 import { useAuth } from "../../contexts/AuthContext";
 
@@ -42,6 +43,7 @@ const groups = [
     [
       [Droplets, "Miellerie & lots", "/miellerie"],
       [Wheat, "Récoltes", "/recoltes"],
+      [ShieldCheck, "Protection anti-frelons", "/anti-frelons"],
       [Package, "Matériel", "/inventaire"],
       [Warehouse, "Atelier", "/atelier"],
     ],
