@@ -52,8 +52,9 @@ const Login = () => {
   };
 
   const handleAdminLogin = () => {
-    setEmail('admin@gestbizz.com');
-    setPassword('admin123');
+    // Pré-remplit seulement l'e-mail de démo (variable d'environnement) ; le mot de passe se saisit.
+    setEmail(process.env.REACT_APP_DEMO_ADMIN_EMAIL || '');
+    setPassword('');
   };
 
   return (
@@ -198,8 +199,7 @@ const Login = () => {
         <div className="mt-4 p-4 bg-white/5 rounded-xl border border-white/10">
           <p className="text-xs text-slate-400 text-center mb-2">Comptes de démonstration:</p>
           <div className="text-xs text-slate-500 space-y-1">
-            <p><span className="text-amber-400">Admin:</span> admin@gestbizz.com / admin123</p>
-            <p><span className="text-amber-400">User:</span> melimiel08@gmail.com / password</p>
+            <p>Identifiants fournis hors dépôt (variables d'environnement, voir README).</p>
           </div>
         </div>
       </div>

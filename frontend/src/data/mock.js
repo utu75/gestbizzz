@@ -3,12 +3,12 @@
 export const mockUser = {
   id: '1',
   name: 'Jean-Pierre Dupont',
-  email: 'jp.dupont@gestbizz.fr',
+  email: 'demo@example.com',
   role: 'Apiculteur',
   avatar: 'JD',
   exploitation: 'Rucher du Soleil',
-  siret: '123 456 789 00012',
-  napi: 'NAPI-75-001234'
+  siret: '00000000000000',
+  napi: 'A0000000'
 };
 
 export const mockRuchers = [
