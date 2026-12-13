@@ -156,7 +156,7 @@ const Admin = () => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('dashboard');
   const [users, setUsers] = useState([
-    { id: '1', name: 'Mon Exploitation', email: 'melimiel08@gmail.com', type: 'VIP', date: '18/12/2025' },
+    { id: '1', name: 'Mon Exploitation', email: 'demo@example.com', type: 'VIP', date: '18/12/2025' },
     { id: '2', name: 'test', email: 'h.rod@live.fr', type: 'DEMO', date: '18/12/2025' }
   ]);
 
